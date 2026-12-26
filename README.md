@@ -23,7 +23,7 @@ This repository documents the work behind that goal: what I study, what I build,
 
 | If you want to see... | Go to |
 | --- | --- |
-| Things I built | [Featured Projects](#-featured-projects) |
+| Things I built | [Featured Projects](#-Featured-Projects) |
 | How I work in labs | [TryHackMe](tryhackme/README.md) · [Hack The Box](hack-the-box/README.md) |
 | What I know | [Knowledge Base](#-knowledge-base) |
 | How I document | [Write-up Template](writeup-templates/writeup-template.md) · [Evidence Standard](#-portfolio-evidence-standard) |
@@ -76,7 +76,7 @@ CTF and guided-lab work is documented with an emphasis on **methodology and less
 Machine and challenge write-ups document reconnaissance, enumeration, initial access, privilege escalation, evidence, remediation, and lessons learned.
 
 **Academy (Jr Cybersecurity Analyst path):** Intro to InfoSec ✅ · Network Foundations ✅
-**Machines:** Cap ✅ · Meow ✅ (write-ups in progress)
+**Machines:** Cap ✅ · Meow ✅ 
 
 → [Hack The Box workspace](hack-the-box/README.md)
 
@@ -221,7 +221,7 @@ Every serious project or write-up should aim to contain:
 └── LICENSE
 ```
 
-Larger projects live in their own repositories and are linked from [Featured Projects](#-featured-projects).
+Larger projects live in their own repositories and are linked from [Featured Projects](#-Featured-Projects).
 
 ## 🚀 Next Milestones
 
